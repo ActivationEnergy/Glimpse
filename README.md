@@ -4,9 +4,9 @@
 
 [产品介绍、安装与完整设置指引](https://activationenergy.github.io/Glimpse/#guide)
 
-## 1.2.1 公开测试版
+## 1.2.2 公开测试版
 
-[下载 Mac 通用安装包](https://github.com/ActivationEnergy/Glimpse/raw/refs/tags/v1.2.1/Releases/v1.2.1/Glimpse-1.2.1-macOS-universal.dmg) · [校验值](Releases/v1.2.1/SHA256SUMS)
+[下载 Mac 通用安装包](https://github.com/ActivationEnergy/Glimpse/raw/refs/tags/v1.2.2/Releases/v1.2.2/Glimpse-1.2.2-macOS-universal.dmg) · [校验值](Releases/v1.2.2/SHA256SUMS)
 
 适用于 macOS 14 及以上，Apple Silicon／Intel 通用。包含 1,105 篇目录作品、54 组离线配景；两组扩展默认不下载。
 
@@ -29,9 +29,11 @@ brew upgrade --cask activationenergy/tap/glimpse
 
 macOS 14／15 的屏保入口在“系统设置 → 屏幕保护程序”；26 及以后在“系统设置 → 墙纸 → 屏幕保护程序”，也可搜索。入口以系统版本为准。
 
-详细步骤、权限解释、升级卸载及排错见[网页使用指引](https://activationenergy.github.io/Glimpse/#guide)与[包内安装说明](Releases/v1.2.1/安装说明.txt)。
+详细步骤、权限解释、升级卸载及排错见[网页使用指引](https://activationenergy.github.io/Glimpse/#guide)与[包内安装说明](Releases/v1.2.2/安装说明.txt)。
 
 ## 本版变化与测试边界
+
+1.2.2 校订贺知章《回乡偶书》的正文为「乡音无改鬓毛衰」，保留「难改」为异文。
 
 1.2.1 修复覆盖安装屏保后“重新检查”仍显示旧版本的问题，并补足屏保目录的只读检查权限。安装器提示已安装时，选择“Replace（替换）”即可更新；完成后回到 App 检查磁盘版本，再到系统设置预览。如果预览仍为黑屏，macOS 可能仍载入旧屏保，请注销并重新登录后再预览。Homebrew 只更新主 App，独立屏保仍需在“安装与帮助”中另行更新。
 
