@@ -4,9 +4,9 @@
 
 [产品介绍、安装与完整设置指引](https://activationenergy.github.io/Glimpse/#guide)
 
-## 1.2.2 公开测试版
+## 1.2.3 公开测试版
 
-[下载 Mac 通用安装包](https://github.com/ActivationEnergy/Glimpse/raw/refs/tags/v1.2.2/Releases/v1.2.2/Glimpse-1.2.2-macOS-universal.dmg) · [校验值](Releases/v1.2.2/SHA256SUMS)
+[下载 Mac 通用安装包](https://github.com/ActivationEnergy/Glimpse/raw/refs/tags/v1.2.3/Releases/v1.2.3/Glimpse-1.2.3-macOS-universal.dmg) · [校验值](Releases/v1.2.3/SHA256SUMS)
 
 适用于 macOS 14 及以上，Apple Silicon／Intel 通用。包含 1,105 篇目录作品、54 组离线配景；两组扩展默认不下载。
 
@@ -29,9 +29,11 @@ brew upgrade --cask activationenergy/tap/glimpse
 
 macOS 14／15 的屏保入口在“系统设置 → 屏幕保护程序”；26 及以后在“系统设置 → 墙纸 → 屏幕保护程序”，也可搜索。入口以系统版本为准。
 
-详细步骤、权限解释、升级卸载及排错见[网页使用指引](https://activationenergy.github.io/Glimpse/#guide)与[包内安装说明](Releases/v1.2.2/安装说明.txt)。
+详细步骤、权限解释、升级卸载及排错见[网页使用指引](https://activationenergy.github.io/Glimpse/#guide)与[包内安装说明](Releases/v1.2.3/安装说明.txt)。
 
 ## 本版变化与测试边界
+
+1.2.3 修复部分作品详情页正文显示为空的问题，保留跨行选择与复制。诗卷与详情可按目录翻篇，也可用「随便读」随机打开作品。Esc 直接返回诗卷并保留浏览位置，在全屏预览时则收起预览。详情页固定显示「乘兴而行」，暂无关联时工具栏按钮置灰。
 
 1.2.2 校订贺知章《回乡偶书》的正文为「乡音无改鬓毛衰」，保留「难改」为异文。
 
