@@ -1,0 +1,28 @@
+{
+  "version": "1.3.0",
+  "build": "2026121601",
+  "channel": "public-test",
+  "catalogEntries": 1113,
+  "bundledCalligraphyWorks": 8,
+  "coreBackgroundGroups": 24,
+  "extensionGroups": 32,
+  "contentSnapshotRevision": 2,
+  "packaging": "split-arch",
+  "architectures": [
+    "arm64",
+    "x86_64"
+  ],
+  "packages": {
+    "arm64": {
+      "file": "Glimpse-1.3.0-macOS-arm64.dmg",
+      "sha256": "ed48980167e976b7b086923f78a748529103f7b2de23098ca834f47eed7abdb2"
+    },
+    "x86_64": {
+      "file": "Glimpse-1.3.0-macOS-x86_64.dmg",
+      "sha256": "28c6bad3bbd192cf6d044b68cf63dc9706795769242a15a9cd4f955189829a63"
+    }
+  },
+  "minimumMacOS": "14.0",
+  "signature": "ad-hoc",
+  "notarized": false
+}

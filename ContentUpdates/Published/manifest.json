@@ -1,0 +1,598 @@
+{
+  "schemaVersion": 2,
+  "revision": 2,
+  "minAppVersion": "1.3.0",
+  "publishedAt": "2026-12-16T07:57:15Z",
+  "payloads": [
+    {
+      "role": "poems",
+      "name": "poems.ce67d0fce470.json",
+      "bytes": 5614857,
+      "sha256": "ce67d0fce470f1a86b0abda8a57fc7e6a0ccf66373999935b8bc67ba1d2bd8c5"
+    },
+    {
+      "role": "backgrounds",
+      "name": "backgrounds.d2604546b34d.json",
+      "bytes": 1653724,
+      "sha256": "d2604546b34dc99c045a87fa9eeccb8d4ef3a95c4bbec8411c01564b50c124e6"
+    },
+    {
+      "role": "wordCloud",
+      "name": "word-cloud.a9af8805a5d5.json",
+      "bytes": 5699,
+      "sha256": "a9af8805a5d5bf7ba281e21ee77189baa5f4b912a10b0e3dfdca097e52944276"
+    }
+  ],
+  "assets": [
+    {
+      "name": "01-lichun-day.webp",
+      "kind": "background",
+      "bytes": 350502,
+      "sha256": "12728770f473e7c2da913b2199d97cafedf89b083c8410174a6ed07bfeb33eac"
+    },
+    {
+      "name": "01-lichun-night.webp",
+      "kind": "background",
+      "bytes": 254930,
+      "sha256": "6691a8dfa5262827fb8cc570bdf14d09da0408640da918900f774d4c9df74cfc"
+    },
+    {
+      "name": "01-river-moon-boat-day.webp",
+      "kind": "background",
+      "bytes": 186144,
+      "sha256": "40c748994cdcadbb7315c58b20af5f8185018fd1368be653a1100ee69d310e5e"
+    },
+    {
+      "name": "01-river-moon-boat-night.webp",
+      "kind": "background",
+      "bytes": 192440,
+      "sha256": "f026e1a11584edd6893fd785e750ca8855615f9351375cf30f2d44cb213fcbe6"
+    },
+    {
+      "name": "02-willow-moon-day.webp",
+      "kind": "background",
+      "bytes": 363088,
+      "sha256": "7f6d4e015693f60bf72d9e83929be9a709748ad49283c235f41d07f8e787beb9"
+    },
+    {
+      "name": "02-willow-moon-night.webp",
+      "kind": "background",
+      "bytes": 370960,
+      "sha256": "61617f2993b2c83d704e3232ec1ab69f663fc5d94840243938668cb0c5c5549c"
+    },
+    {
+      "name": "02-yushui-day.webp",
+      "kind": "background",
+      "bytes": 346762,
+      "sha256": "c8f57e4592e491c8327b20e11d27d00d86b956944ac4e119aaeb40f8255d8d4f"
+    },
+    {
+      "name": "02-yushui-night.webp",
+      "kind": "background",
+      "bytes": 282386,
+      "sha256": "3acb48356e2d31e6d762243d8dcc7bea7c30f046ebe7c823533f95bc94ffc9f5"
+    },
+    {
+      "name": "03-jingzhe-day.webp",
+      "kind": "background",
+      "bytes": 238638,
+      "sha256": "e861d52a722da06e8c6a86e0fee1cadbaaa863af690a50f6d7faf7ae9a781fae"
+    },
+    {
+      "name": "03-jingzhe-night.webp",
+      "kind": "background",
+      "bytes": 217084,
+      "sha256": "52dad60c3275f3bdb3960784e46a29fcab44ab5659d5144e7807506323776ec2"
+    },
+    {
+      "name": "03-misty-mountains-day.webp",
+      "kind": "background",
+      "bytes": 251892,
+      "sha256": "5bf180f6829a4c23749fb33239b96d1857fd25274fca5b9f2fa4bd7fc1c09fc3"
+    },
+    {
+      "name": "03-misty-mountains-night.webp",
+      "kind": "background",
+      "bytes": 224580,
+      "sha256": "7de710cfdaca94c7efe93503f7633effada16dc4363db0e8a21737164949daef"
+    },
+    {
+      "name": "04-chunfen-day.webp",
+      "kind": "background",
+      "bytes": 380594,
+      "sha256": "a404d3ddaacafebf75c9aae38588d3d04cc39de737d97e3c97f4e79bfd5ddef5"
+    },
+    {
+      "name": "04-chunfen-night.webp",
+      "kind": "background",
+      "bytes": 245988,
+      "sha256": "d5c565c82f12fb166324b69b37288929601fcec42a76143b67ac8c163e761940"
+    },
+    {
+      "name": "04-clear-mountain-morning-day.webp",
+      "kind": "background",
+      "bytes": 261610,
+      "sha256": "51cd3bd8d4ee8f1cedb422c83e4be90265ee2dd753a063b5c12d362e958747ac"
+    },
+    {
+      "name": "04-clear-mountain-morning-night.webp",
+      "kind": "background",
+      "bytes": 227294,
+      "sha256": "ce84c099788459ad9a227d5580e6cfcd9a0268d014a9996bd0b95369a4eaa931"
+    },
+    {
+      "name": "05-qingming-day.webp",
+      "kind": "background",
+      "bytes": 387060,
+      "sha256": "78c812571d844d9c7aa45f35bd7eb64c0e601724b6d51db1d8be67217bf70bb3"
+    },
+    {
+      "name": "05-qingming-night.webp",
+      "kind": "background",
+      "bytes": 328442,
+      "sha256": "07dad97e14b57327daeea737488dc39baa395ec32cebad0b96ecda2b8330f3e9"
+    },
+    {
+      "name": "06-guyu-day.webp",
+      "kind": "background",
+      "bytes": 407192,
+      "sha256": "8fbbb27fae9a8bf43764572ad6845a1241e5eaf382725e5d25274fa377ebcbc7"
+    },
+    {
+      "name": "06-guyu-night.webp",
+      "kind": "background",
+      "bytes": 319154,
+      "sha256": "dfac7ddc8f4a7a6b9f75dd0c8d545667d5afb1622e79b7cf9cb9c7b82296bb2b"
+    },
+    {
+      "name": "06-spring-willow-blossom-day.webp",
+      "kind": "background",
+      "bytes": 577620,
+      "sha256": "1e90c1c3f83b0c2a36b6a43c8779dbdc9ce71e2444500759752c3760ad28b0ec"
+    },
+    {
+      "name": "06-spring-willow-blossom-night.webp",
+      "kind": "background",
+      "bytes": 445648,
+      "sha256": "710697a9e2ea7d0d1edfe2d9df1df4e1184521aab3f292d4dda818a8a45661a9"
+    },
+    {
+      "name": "07-lixia-day.webp",
+      "kind": "background",
+      "bytes": 338326,
+      "sha256": "a006ea9b81a728d6bb05c21d2bdee6939709c5801cdfde6289629448b59e990d"
+    },
+    {
+      "name": "07-summer-lotus-day.webp",
+      "kind": "background",
+      "bytes": 238754,
+      "sha256": "bfdabde1cc40f9d449b62c967189a75a06ad55b484645d7787314f207ea2e236"
+    },
+    {
+      "name": "07-summer-lotus-night.webp",
+      "kind": "background",
+      "bytes": 165192,
+      "sha256": "3c98b12f67181ea0698b249c12da10fd505bc2ae9aa8dd10c546bd307a0a59df"
+    },
+    {
+      "name": "08-autumn-reeds-day.webp",
+      "kind": "background",
+      "bytes": 303336,
+      "sha256": "88572d8eb72f808b7516ecd15118c967dbbd08fe8ae18619ad1f98b7035c67b5"
+    },
+    {
+      "name": "08-autumn-reeds-night.webp",
+      "kind": "background",
+      "bytes": 308804,
+      "sha256": "08d9e84ebad7b70fdf7da5b4682e8cf5237476852b954464da2b47e13de64deb"
+    },
+    {
+      "name": "08-xiaoman-day.webp",
+      "kind": "background",
+      "bytes": 308214,
+      "sha256": "7f69f6d08ce3dc5716ccd0e1f1d2085b448002fc5513ffc61383f02a65e37d06"
+    },
+    {
+      "name": "09-mangzhong-day.webp",
+      "kind": "background",
+      "bytes": 269412,
+      "sha256": "456cbf12e9c476de5a6b211f0fd37ff4b67d60d303b06be858e3e1036d49746e"
+    },
+    {
+      "name": "09-snow-river-day.webp",
+      "kind": "background",
+      "bytes": 244578,
+      "sha256": "79a4e33d32fdd5ee54b76515410d9a73055c8ad7e9ebdb5f2405291bad06c084"
+    },
+    {
+      "name": "09-snow-river-night.webp",
+      "kind": "background",
+      "bytes": 237890,
+      "sha256": "7419c117a26b6dd56ea4eb11b97d3a9d855bfb465d226bfb63db936139510f4d"
+    },
+    {
+      "name": "10-plum-snow-day.webp",
+      "kind": "background",
+      "bytes": 233740,
+      "sha256": "45100b5f5d1127525a4e40e1eb13f668e8edb8bd28e2fc61f2e495d458e2dce4"
+    },
+    {
+      "name": "10-plum-snow-night.webp",
+      "kind": "background",
+      "bytes": 182174,
+      "sha256": "215675c7e4001bee4479fb6c83b26bfbbe21886a0c2c0051c5c08feda7eff702"
+    },
+    {
+      "name": "10-xiazhi-day.webp",
+      "kind": "background",
+      "bytes": 338334,
+      "sha256": "db29fc72cbbaee85fa8d4aab3e9dd97169112dddcdf5c7034b91ff1f9c36e81b"
+    },
+    {
+      "name": "11-pine-stream-day.webp",
+      "kind": "background",
+      "bytes": 426064,
+      "sha256": "cbd76f1d9f6dfbfde516f0aaac542bff6ed30bdb0365e9d9883d7e1b6fe16c25"
+    },
+    {
+      "name": "11-pine-stream-night.webp",
+      "kind": "background",
+      "bytes": 352722,
+      "sha256": "2402e7f7490b057eb4ae23c7a0883080a9358f92fbaebd1d43ecfba3399057b2"
+    },
+    {
+      "name": "11-xiaoshu-day.webp",
+      "kind": "background",
+      "bytes": 405538,
+      "sha256": "ba90d8f471d66f03e6b6833e177b54779e0d6d5f96f98bfb44140d3f6b9890d0"
+    },
+    {
+      "name": "12-bamboo-shade-day.webp",
+      "kind": "background",
+      "bytes": 273806,
+      "sha256": "02a120f7d95845fe36442cb1128d6a0ca1634259a1921b061d317579f56a5ecd"
+    },
+    {
+      "name": "12-bamboo-shade-night.webp",
+      "kind": "background",
+      "bytes": 204068,
+      "sha256": "4b0228c26a14d466eb6ee15b53a885656c96a27f992d920042e2685df078db01"
+    },
+    {
+      "name": "12-dashu-day.webp",
+      "kind": "background",
+      "bytes": 362840,
+      "sha256": "3ad26dab559279fbcd5fca8fcd7bf726b2ea8a073aabffc08cdfb1cf09c16189"
+    },
+    {
+      "name": "13-courtyard-lantern-day.webp",
+      "kind": "background",
+      "bytes": 317968,
+      "sha256": "06413c2b172f1d6e7802d3ceeb982080083278743d79304c8f56fa7f0b4d07a7"
+    },
+    {
+      "name": "13-courtyard-lantern-night.webp",
+      "kind": "background",
+      "bytes": 261222,
+      "sha256": "b682f907f0bb6113c0ec6f3b9590b0bb0008a9b8170b9fdac8193aeae73a8b7b"
+    },
+    {
+      "name": "13-liqiu-day.webp",
+      "kind": "background",
+      "bytes": 300478,
+      "sha256": "ba61a9f753791e7e717bfa4abfca0797af07fb9092a7a7d14b0bacbd534e013e"
+    },
+    {
+      "name": "14-chrysanthemum-hill-day.webp",
+      "kind": "background",
+      "bytes": 364812,
+      "sha256": "507d4f268d1950d042f0c844deabc4123a6a1bc997338567ee55bc23fa4c61c4"
+    },
+    {
+      "name": "14-chrysanthemum-hill-night.webp",
+      "kind": "background",
+      "bytes": 242328,
+      "sha256": "b544915673190c3453e6c9c818ee68fac45aeca4dcae25a13609f5b79685510d"
+    },
+    {
+      "name": "14-chushu-day.webp",
+      "kind": "background",
+      "bytes": 411212,
+      "sha256": "eba93fce815bf801ed9d3dad90a58adc407c96769484d02456bc852ac88992b9"
+    },
+    {
+      "name": "15-bailu-day.webp",
+      "kind": "background",
+      "bytes": 449028,
+      "sha256": "10b2d8145a0301a168d39cfa280268aba8f1f3838d96025728b161605299649c"
+    },
+    {
+      "name": "15-rain-lake-day.webp",
+      "kind": "background",
+      "bytes": 182386,
+      "sha256": "70b64998f062b42893c52a0630666d3df89b170969d001a59a3aaaf74cf60984"
+    },
+    {
+      "name": "15-rain-lake-night.webp",
+      "kind": "background",
+      "bytes": 134890,
+      "sha256": "3877135975d69a43f59a1c3b2efe9cfba0ac9c3e67198e3b73c34be163295150"
+    },
+    {
+      "name": "16-qiufen-day.webp",
+      "kind": "background",
+      "bytes": 206166,
+      "sha256": "abc01095dcc329ae386922d86957fb03f9440807966268955ba4679713501367"
+    },
+    {
+      "name": "16-rural-fields-day.webp",
+      "kind": "background",
+      "bytes": 463176,
+      "sha256": "73d2780adf094f952480a8168bde7c20e604dabc681423e0102685fcf3a2dfa5"
+    },
+    {
+      "name": "16-rural-fields-night.webp",
+      "kind": "background",
+      "bytes": 333634,
+      "sha256": "1ac6af8bf0439addad65e86f6bd7a9204b321ca4581da668cf473f31e8c96d59"
+    },
+    {
+      "name": "17-frontier-ridges-day.webp",
+      "kind": "background",
+      "bytes": 309908,
+      "sha256": "c4eaf3512df10ca1fa033c043ab79b24f9bfd61d80547e6f86e1828e0df5339f"
+    },
+    {
+      "name": "17-frontier-ridges-night.webp",
+      "kind": "background",
+      "bytes": 181258,
+      "sha256": "b548fcefd1536ec13b34b5c7ecc156d9ee3898f01b7f320b60e8b55330cf7eec"
+    },
+    {
+      "name": "17-hanlu-day.webp",
+      "kind": "background",
+      "bytes": 426684,
+      "sha256": "ebf6bdc572c6c1c6c0222c3c4c68964ea3790d128d4695b014a22ecbca9fce14"
+    },
+    {
+      "name": "18-sea-sail-day.webp",
+      "kind": "background",
+      "bytes": 212016,
+      "sha256": "41d0901c1b02c717568a593a795ccb383df9428c9f30fe0334d80bea40ea1f64"
+    },
+    {
+      "name": "18-sea-sail-night.webp",
+      "kind": "background",
+      "bytes": 222288,
+      "sha256": "05022644b06ae1d8379856e2453b2e462fbf0aff097886e551bf20ee61cc0a52"
+    },
+    {
+      "name": "18-shuangjiang-day.webp",
+      "kind": "background",
+      "bytes": 446416,
+      "sha256": "9f053813d43744aa77b0157f628c1eda4e327706c157efe3cce8eaa0a4d0cff0"
+    },
+    {
+      "name": "19-lidong-day.webp",
+      "kind": "background",
+      "bytes": 377608,
+      "sha256": "d7269e8ae8a0447f19f91428ed9dd6b5accbdb167275ce52124cafacac7a31ba"
+    },
+    {
+      "name": "19-stream-bridge-day.webp",
+      "kind": "background",
+      "bytes": 446796,
+      "sha256": "c0f282ccf971ab62be841ae345fd05214ab14fa2aea42704dc0540842e67e10c"
+    },
+    {
+      "name": "19-stream-bridge-night.webp",
+      "kind": "background",
+      "bytes": 351294,
+      "sha256": "e3b4f49d417e446a0125e81c0f710f51e3a84921443961644c6dbc14ec00bedd"
+    },
+    {
+      "name": "20-rain-banana-day.webp",
+      "kind": "background",
+      "bytes": 320150,
+      "sha256": "afbff517838f7bcfe9ab2f179ca6f409e5b099c3046dbcf109f8e8ba9230bb73"
+    },
+    {
+      "name": "20-rain-banana-night.webp",
+      "kind": "background",
+      "bytes": 201384,
+      "sha256": "ba6308ab7da7516e57f5185f5595ea4c0111d8ad39c6eace4e799a0072a37604"
+    },
+    {
+      "name": "20-xiaoxue-day.webp",
+      "kind": "background",
+      "bytes": 516868,
+      "sha256": "a79b9c203949d2c9a81608a9c0009c396656ed044f3685b4be93612ec2fbc05e"
+    },
+    {
+      "name": "21-autumn-hibiscus-day.webp",
+      "kind": "background",
+      "bytes": 258056,
+      "sha256": "ff7dfafea0433d7662cc933647ab315c4d86b6e5503c408c0db6bbee25507898"
+    },
+    {
+      "name": "21-autumn-hibiscus-night.webp",
+      "kind": "background",
+      "bytes": 241652,
+      "sha256": "bd38323f6d04121bfa85e4c4b8ca65d4b4dd1db5c6be2fefc228a84092dbcb40"
+    },
+    {
+      "name": "21-daxue-day.webp",
+      "kind": "background",
+      "bytes": 351658,
+      "sha256": "1e585c410441f581c10801832096b000981e244cf314daa189e4d148b702e03a"
+    },
+    {
+      "name": "22-dongzhi-day.webp",
+      "kind": "background",
+      "bytes": 437970,
+      "sha256": "aeea064a9a071ed6e4c92f9b9ade22d3b4fd0e75ef96e8779c9b633ba3c9c58d"
+    },
+    {
+      "name": "22-paulownia-shadows-day.webp",
+      "kind": "background",
+      "bytes": 385158,
+      "sha256": "918fba17b1f7e4e61c38d93eab43090b39f321889c0fb01e9035d82d5e99a171"
+    },
+    {
+      "name": "22-paulownia-shadows-night.webp",
+      "kind": "background",
+      "bytes": 242622,
+      "sha256": "92c9dab37e5640cb4a49a7f45313498bfa3b12564b0361a16db7abb8a6e0bf07"
+    },
+    {
+      "name": "23-spring-fields-day.webp",
+      "kind": "background",
+      "bytes": 385274,
+      "sha256": "229a8f8f237e5eae039ca071d36337b3be302f0d187680b24075df2784efe288"
+    },
+    {
+      "name": "23-spring-fields-night.webp",
+      "kind": "background",
+      "bytes": 265440,
+      "sha256": "ba141e410e68cca8cddb0b0cddda312162e6cb8839b43f5e022e267869c0401b"
+    },
+    {
+      "name": "23-xiaohan-day.webp",
+      "kind": "background",
+      "bytes": 218530,
+      "sha256": "1f3b2e7fd07a92fba104540077efac9bb8bc4e0922b253f856ebd324cad23e79"
+    },
+    {
+      "name": "24-dahan-day.webp",
+      "kind": "background",
+      "bytes": 369598,
+      "sha256": "24dda4bcd44e481a5fc948ea70cf04bfb02c28d321f1ac77b713400b76f743f1"
+    },
+    {
+      "name": "24-red-autumn-mountain-day.webp",
+      "kind": "background",
+      "bytes": 446864,
+      "sha256": "ed05097addb56cb8e0b9ee0041165a8e565869c393d85f7d5f5d5cd6335f7357"
+    },
+    {
+      "name": "24-red-autumn-mountain-night.webp",
+      "kind": "background",
+      "bytes": 303594,
+      "sha256": "86f982297a829eed86f948da6ef15df18fb5386669a5df2fe20632450703f951"
+    },
+    {
+      "name": "25-nanchao-temples-day.webp",
+      "kind": "background",
+      "bytes": 220686,
+      "sha256": "b1d9d8b03f2625e1e466951ebcbf4443649b2bba8996115ea7e76858d5f1647e"
+    },
+    {
+      "name": "25-snow-pine-path-day.webp",
+      "kind": "background",
+      "bytes": 359910,
+      "sha256": "0ad697c65d3cce84de6e781d74f85106e7ecd4fce561023580d57187555aabac"
+    },
+    {
+      "name": "25-snow-pine-path-night.webp",
+      "kind": "background",
+      "bytes": 294508,
+      "sha256": "e75048fb268e9b2658b8194c89c15c6c9dff983224b8e087b18713c88a4d7403"
+    },
+    {
+      "name": "26-frontier-moon-day.webp",
+      "kind": "background",
+      "bytes": 292048,
+      "sha256": "cda444c1b5aecc89e0efa74251d1cd7f4b1d2d5e81473164ce3755ea3eaeb5b6"
+    },
+    {
+      "name": "27-red-chamber-moon-day.webp",
+      "kind": "background",
+      "bytes": 337328,
+      "sha256": "2118d5ff0fcc19fc7847467c152897ca2982d14438c7be820fa1ededeb83c9d0"
+    },
+    {
+      "name": "28-chibi-river-day.webp",
+      "kind": "background",
+      "bytes": 345534,
+      "sha256": "132a5153740384e9e94e8bcfbe01b30fb3542417c3b433fe08ed18e37efe24d9"
+    },
+    {
+      "name": "boyuan-tie.webp",
+      "kind": "calligraphy",
+      "bytes": 236026,
+      "sha256": "0feafe86d5acaeac5c118e6907992a6800a61646b20250b7c2d12d6b7ae063d4"
+    },
+    {
+      "name": "chile-grassland-day.webp",
+      "kind": "background",
+      "bytes": 393034,
+      "sha256": "448a6925cdd489ff35e1f105580e8430aa3eba0d9aedd70912227e02407d2d87"
+    },
+    {
+      "name": "cloud-storm-day.webp",
+      "kind": "background",
+      "bytes": 433696,
+      "sha256": "375f6b3d9a780f865f61ca34c10f77dec06771ac22983af8dc745cde4777d8f5"
+    },
+    {
+      "name": "frontier-autumn-city-day.webp",
+      "kind": "background",
+      "bytes": 297790,
+      "sha256": "9f1fd3a2b49b19522cd0f34623fde54c0c84cc688e04ad560860a93ace9b9068"
+    },
+    {
+      "name": "frontier-autumn-city-night.webp",
+      "kind": "background",
+      "bytes": 177934,
+      "sha256": "9f76cdfb4eb094c99ed48c3a30d6e78b88f088b8d507f777f0d3a4c9b1b1f830"
+    },
+    {
+      "name": "hanshi-tie.webp",
+      "kind": "calligraphy",
+      "bytes": 878260,
+      "sha256": "ad76cbcfddd9ed2d75bab584551082ff4a7613f02f8adc897df95ea502e10c55"
+    },
+    {
+      "name": "jizhi-wengao.webp",
+      "kind": "calligraphy",
+      "bytes": 1253866,
+      "sha256": "c7641f33b83355ae423ff5f294d6296c7aa00883c467542b36d8d5daf1c362d3"
+    },
+    {
+      "name": "kuaixue-shiqing.webp",
+      "kind": "calligraphy",
+      "bytes": 1121212,
+      "sha256": "b48e467c111496d154e8a8679239c53339e836af5349eeb7c59ce9fa1e8b8a5b"
+    },
+    {
+      "name": "lanting-shenlong.webp",
+      "kind": "calligraphy",
+      "bytes": 1254182,
+      "sha256": "37ffa4294d06ee7bda3d290706ddff738d2fecfc36162b43dcd11094a4df60ef"
+    },
+    {
+      "name": "tang-yin-guyu-qilv.webp",
+      "kind": "calligraphy",
+      "bytes": 824180,
+      "sha256": "7b519060a0f443e1988fb5050812f2bb271fad1f5930f76e67fdc51be5a73557"
+    },
+    {
+      "name": "weicheng-farewell-day.webp",
+      "kind": "background",
+      "bytes": 382244,
+      "sha256": "65fafb5fbb5bf3395844651b45e6dfdab1e3f50ff505de9a8d871c5ec05959b4"
+    },
+    {
+      "name": "wen-zhengming-jinling-zhongqiu.webp",
+      "kind": "calligraphy",
+      "bytes": 459138,
+      "sha256": "ddee8cde8949812ea74f3fbedd3072af3d21570ec558c712a2c1dc2e6e50768e"
+    },
+    {
+      "name": "zhongqiu-tie.webp",
+      "kind": "calligraphy",
+      "bytes": 174702,
+      "sha256": "3d1e804b85105357b7c7283f84a20a2b3a878b9c46b2e0da489749bfb288abb0"
+    }
+  ]
+}
