@@ -4,15 +4,15 @@
 
 [产品介绍、安装与完整设置指引](https://activationenergy.github.io/apps/glimpse/) · [用户手册](https://activationenergy.github.io/apps/glimpse/docs/getting-started/#guide) · [更新记录](https://activationenergy.github.io/apps/glimpse/changelog/)
 
-## 1.3.0 公开测试版
+## 1.3.1 公开测试版
 
-- [下载 Apple Silicon (M 系列芯片) 安装包](https://github.com/ActivationEnergy/Glimpse/raw/refs/tags/v1.3.0/Releases/v1.3.0/Glimpse-1.3.0-macOS-arm64.dmg)
-- [下载 Intel 芯片安装包](https://github.com/ActivationEnergy/Glimpse/raw/refs/tags/v1.3.0/Releases/v1.3.0/Glimpse-1.3.0-macOS-x86_64.dmg)
-- [校验值 (SHA256SUMS)](Releases/v1.3.0/SHA256SUMS)
+- [下载 Apple Silicon (M 系列芯片) 安装包](https://github.com/ActivationEnergy/Glimpse/raw/refs/tags/v1.3.1/Releases/v1.3.1/Glimpse-1.3.1-macOS-arm64.dmg)
+- [下载 Intel 芯片安装包](https://github.com/ActivationEnergy/Glimpse/raw/refs/tags/v1.3.1/Releases/v1.3.1/Glimpse-1.3.1-macOS-x86_64.dmg)
+- [校验值 (SHA256SUMS)](Releases/v1.3.1/SHA256SUMS)
 
-适用于 macOS 14 及以上，按芯片架构分别打包（各约 73 MB）。内置 1,113 篇核心正式作品（含 8 幅古代书法名帖展卷）与 24 组离线核心配景；二十四节气等 32 组扩展配景及后续新增诗词、书法可在设置中主动开启“内容与配景更新”按需同步（默认关闭）。
+适用于 macOS 14 及以上。按芯片架构分别打包，每份约 73 MB。内置 1,123 篇作品，含 8 幅古代书法名帖和 24 组离线配景。设置中的“内容与配景更新”默认关闭。开启后可按需同步 32 组扩展配景和后续新增作品。
 
-也可使用 Homebrew（自动匹配 Apple Silicon 或 Intel）：
+Homebrew 会自动匹配 Apple Silicon 或 Intel。首次安装和升级分别使用以下命令。
 
 ```sh
 brew install --cask activationenergy/tap/glimpse
@@ -31,9 +31,18 @@ brew upgrade --cask activationenergy/tap/glimpse
 
 macOS 14／15 的屏保入口在“系统设置 → 屏幕保护程序”；26 及以后在“系统设置 → 墙纸 → 屏幕保护程序”，也可搜索。入口以系统版本为准。
 
-详细步骤、权限解释、升级卸载及排错见[网页使用指引](https://activationenergy.github.io/apps/glimpse/docs/getting-started/#guide)与[包内安装说明](Releases/v1.3.0/安装说明.txt)。
+详细步骤、权限解释、升级卸载及排错见[网页使用指引](https://activationenergy.github.io/apps/glimpse/docs/getting-started/#guide)与[包内安装说明](Releases/v1.3.1/安装说明.txt)。
 
-## 本版变化与测试边界
+## 1.3.1 更新内容
+
+- 收录张岱《西湖七月半》、姚鼐《登泰山记》、袁宏道《虎丘记》等八篇山水小品，以及刘禹锡的两首玄都观诗。
+- 《洛神赋》《琵琶行》等长诗文可读到篇末。全屏放不下时，正文自动向上滚动。屏保会等完整的一轮展读结束再换篇。《牡丹亭》《西厢记》等长篇作品在屏保里展读选段所在的整章、整折或整出，手动预览和“阅读全文”保留全本。
+- 在详情页按 `⇧⌘P` 进入全屏预览。长诗文滚动时按空格暂停或继续，可用滚轮或拖动调整位置，按 `Esc` 收起。
+- 详情页的长题名可在原文栏内换行。右上角“返回”逐级退回，左上角“诗卷”直接回目录。
+
+**升级提醒**　使用系统屏保时，升级应用后请在“安装与帮助”中同步更新屏保。仅更新诗库不会改变旧版的排版和滚动行为。
+
+## 过往版本与测试边界
 
 **1.3.0**：
 - **新增古代书法展卷**：首批内置 8 幅馆藏公有领域名迹，覆盖横卷（王羲之《兰亭集序》、颜真卿《祭侄文稿》、苏轼《寒食帖》）、尺牍单屏（王羲之《快雪时晴帖》、王献之《中秋帖》、王珣《伯远帖》）与竖轴（文徵明《金陵中秋》、唐寅《书七言律诗轴·谷雨》）。屏保与全屏诗笺采用宋式“左画心 · 右素笺竖排今文”展陈，随帖纸调色，60fps 舒缓展卷并使今文与画心视线同步；默认古籍旁点句读，可在设置切换现代竖排标点。全屏展卷支持单击暂停／继续，拖拽或滚轮自由展卷。

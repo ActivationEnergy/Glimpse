@@ -1,26 +1,26 @@
 {
   "schemaVersion": 2,
-  "revision": 2,
+  "revision": 3,
   "minAppVersion": "1.3.0",
-  "publishedAt": "2026-12-16T07:57:15Z",
+  "publishedAt": "2026-12-17T15:42:34Z",
   "payloads": [
     {
       "role": "poems",
-      "name": "poems.ce67d0fce470.json",
-      "bytes": 5614857,
-      "sha256": "ce67d0fce470f1a86b0abda8a57fc7e6a0ccf66373999935b8bc67ba1d2bd8c5"
+      "name": "poems.37f7ba403eb7.json",
+      "bytes": 5655699,
+      "sha256": "37f7ba403eb70fc7faebd3d2ac7393498ad5262cf79e2f2a37f8fda76dfb8ad0"
     },
     {
       "role": "backgrounds",
-      "name": "backgrounds.d2604546b34d.json",
-      "bytes": 1653724,
-      "sha256": "d2604546b34dc99c045a87fa9eeccb8d4ef3a95c4bbec8411c01564b50c124e6"
+      "name": "backgrounds.98b206074bf1.json",
+      "bytes": 1657689,
+      "sha256": "98b206074bf11fdc1d5b15b470c189275111a7c08f472a36fc97072823bf6006"
     },
     {
       "role": "wordCloud",
-      "name": "word-cloud.a9af8805a5d5.json",
+      "name": "word-cloud.6646d20b3268.json",
       "bytes": 5699,
-      "sha256": "a9af8805a5d5bf7ba281e21ee77189baa5f4b912a10b0e3dfdca097e52944276"
+      "sha256": "6646d20b3268f6dd45b55cadeed69ad6979f009417fec397bc53c70876f76236"
     }
   ],
   "assets": [
